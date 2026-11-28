@@ -1,0 +1,4 @@
+0.08 leave
+0.88 arrive
+3.33 hop
+3.79 bonk

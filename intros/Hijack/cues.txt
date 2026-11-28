@@ -1,0 +1,5 @@
+0.04 click
+0.38 arrive
+0.63 bonk
+3.33 leave
+4.13 hop
