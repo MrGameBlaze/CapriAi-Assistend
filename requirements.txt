@@ -1,0 +1,15 @@
+openai
+python-dotenv
+edge-tts
+pygame
+pyautogui
+pyperclip
+mss
+Pillow
+send2trash
+faster-whisper
+sounddevice
+numpy
+fish-audio-sdk
+pycaw
+comtypes
